@@ -1,4 +1,4 @@
-
+### Home
 # StringsAdd
 
 Welcome to the **StringsAdd** project! This project is dedicated to providing a collection of string manipulation functions designed to make working with strings easier and more efficient. Our initial focus is on the `titleCase` function, which converts a string to title case by capitalizing the first letter of each word.
